@@ -7,7 +7,7 @@ Built programs for the Station Dispatch Display. The source is kept elsewhere.
 `update.json` tells the tablet app which version to install. Each tablet checks it once a day (and from
 Settings, Updates, "Check for updates now").
 
-- **stable**: what every tablet installs. Not set yet.
+- **stable**: what every tablet installs. Version 2.1.4 since 12/10/2026.
 - **test**: test versions, only for tablets set to the Test update channel.
 
 A tablet installs a version only when:

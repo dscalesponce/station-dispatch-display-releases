@@ -1,5 +1,11 @@
 {
   "tablet": {
+    "stable": {
+      "versionCode": 21,
+      "versionName": "2.1.4",
+      "url": "https://github.com/dscalesponce/station-dispatch-display-releases/releases/download/tablet-2.1.4-test/station-dispatch-display-2.1.4-test.apk",
+      "sha256": "bd60d78a9ee523b86226d77707ef5415bba351632acdd18490edde53d5c1645b"
+    },
     "test": {
       "versionCode": 21,
       "versionName": "2.1.4",
