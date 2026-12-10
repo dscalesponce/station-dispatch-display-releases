@@ -18,3 +18,15 @@ A tablet installs a version only when:
 - no call card is up.
 
 The APK files are attached to the releases on this page.
+
+## Windows setups
+
+`update.json` also tells the Windows programs (the Station Dispatch Display, the Station Dispatch Call Alert and the
+CAD collector) which version to install. Each PC checks once a day at its check hour (config.ini `[updates]`).
+
+- **stable**: what every PC installs.
+- **test**: only PCs set to the test channel see it, a few days before the others.
+
+A PC installs a version only when the setup file matches the SHA-256 listed in `update.json`, the version is newer
+than its own, and no call card is up. The update replaces program files only; settings, the logo and the CAD password
+are kept. The setups are attached to the `windows-<version>` releases on this page.

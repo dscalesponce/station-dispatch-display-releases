@@ -12,5 +12,22 @@
       "url": "https://github.com/dscalesponce/station-dispatch-display-releases/releases/download/tablet-2.1.5-test/station-dispatch-display-2.1.5-test.apk",
       "sha256": "b6cfc9c2708e8ffdd8b2e6a1b6c59bcde8a07ced185d1881131e6a4dab4bc52c"
     }
+  },
+  "windows": {
+    "test": {
+      "version": "1.14.1",
+      "notes": "First automatic update test: version number only, no other changes",
+      "published": "2026-12-10",
+      "display": {
+        "url": "https://github.com/dscalesponce/station-dispatch-display-releases/releases/download/windows-1.14.1/station-dispatch-display-setup-1.14.1.exe",
+        "size": 5317389,
+        "sha256": "e19410d303c776e490468056bbb5fbac68a5f405279abc71c103d2e3ff0def84"
+      },
+      "alert": {
+        "url": "https://github.com/dscalesponce/station-dispatch-display-releases/releases/download/windows-1.14.1/station-dispatch-call-alert-setup-1.14.1.exe",
+        "size": 5317299,
+        "sha256": "65b7d055531912cfb80554156d17063bb4c7f0287ac69d931c77de99873a1ce0"
+      }
+    }
   }
 }
