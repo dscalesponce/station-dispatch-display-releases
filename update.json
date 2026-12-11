@@ -29,6 +29,21 @@
         "size": 5317371,
         "sha256": "9dc9e5070b0a6198fc06c6519b62ce347cfea2b9fc38240ab4847dbf31bcfd97"
       }
+    },
+    "stable": {
+      "version": "1.14.2",
+      "notes": "Devices report their version to the collector; the collector status page shows a Version column.",
+      "published": "2026-12-11",
+      "display": {
+        "url": "https://github.com/dscalesponce/station-dispatch-display-releases/releases/download/windows-1.14.2/station-dispatch-display-setup-1.14.2.exe",
+        "size": 5317511,
+        "sha256": "8c3fe57fbc95e944c1d490685a789ebeb07ed8ac19db15c3089a3c2ea8b76087"
+      },
+      "alert": {
+        "url": "https://github.com/dscalesponce/station-dispatch-display-releases/releases/download/windows-1.14.2/station-dispatch-call-alert-setup-1.14.2.exe",
+        "size": 5317371,
+        "sha256": "9dc9e5070b0a6198fc06c6519b62ce347cfea2b9fc38240ab4847dbf31bcfd97"
+      }
     }
   }
 }
