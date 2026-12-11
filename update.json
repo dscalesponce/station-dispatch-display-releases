@@ -7,10 +7,10 @@
       "sha256": "5e5cf50df79f5b8cb0deeb93319a1459cc60c7d439075a789ac469d4b5335795"
     },
     "test": {
-      "versionCode": 23,
-      "versionName": "2.1.6",
-      "url": "https://github.com/dscalesponce/station-dispatch-display-releases/releases/download/tablet-2.1.6-test/station-dispatch-display-2.1.6-test.apk",
-      "sha256": "5e5cf50df79f5b8cb0deeb93319a1459cc60c7d439075a789ac469d4b5335795"
+      "versionCode": 24,
+      "versionName": "2.1.7",
+      "url": "https://github.com/dscalesponce/station-dispatch-display-releases/releases/download/tablet-2.1.7-test/station-dispatch-display-2.1.7-test.apk",
+      "sha256": "412f6128cdcdb2adc9ada2c16fe2a28e30f46332bc8b0015388c84580b3472ea"
     }
   },
   "windows": {
