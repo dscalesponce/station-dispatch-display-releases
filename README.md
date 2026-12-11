@@ -7,7 +7,7 @@ Built programs for the Station Dispatch Display. The source is kept elsewhere.
 `update.json` tells the tablet app which version to install. Each tablet checks it once a day (and from
 Settings, Updates, "Check for updates now").
 
-- **stable**: what every tablet installs. Version 2.1.6 since 12/11/2026.
+- **stable**: what every tablet installs. Version 2.1.8 since 12/11/2026.
 - **test**: test versions, only for tablets set to the Test update channel.
 - **wifiLock**: the Wi-Fi network the tablets stay on (version 2.1.8 and later). A tablet takes it unless the name was
   typed or cleared by hand in its Settings. Only the network name is here, never its password.
