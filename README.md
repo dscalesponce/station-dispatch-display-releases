@@ -9,6 +9,8 @@ Settings, Updates, "Check for updates now").
 
 - **stable**: what every tablet installs. Version 2.1.6 since 12/11/2026.
 - **test**: test versions, only for tablets set to the Test update channel.
+- **wifiLock**: the Wi-Fi network the tablets stay on (version 2.1.8 and later). A tablet takes it unless the name was
+  typed or cleared by hand in its Settings. Only the network name is here, never its password.
 
 A tablet installs a version only when:
 
