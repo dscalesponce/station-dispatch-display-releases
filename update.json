@@ -2,10 +2,10 @@
   "tablet": {
     "wifiLock": "TPI Private WiFi",
     "stable": {
-      "versionCode": 26,
-      "versionName": "2.1.9",
-      "url": "https://github.com/dscalesponce/station-dispatch-display-releases/releases/download/tablet-2.1.9-test/station-dispatch-display-2.1.9-test.apk",
-      "sha256": "60f88c401909d62c39b3b62f2497cb7c3333bf51b8323915ea4713661a6154b4"
+      "versionCode": 27,
+      "versionName": "2.1.10",
+      "url": "https://github.com/dscalesponce/station-dispatch-display-releases/releases/download/tablet-2.1.10-test/station-dispatch-display-2.1.10-test.apk",
+      "sha256": "b76536df1c2d404c144a8ecd1b6cdb3aaecafe751b0628a3bf2d0d58195ab291"
     },
     "test": {
       "versionCode": 27,
