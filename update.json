@@ -16,18 +16,18 @@
   },
   "windows": {
     "test": {
-      "version": "1.15.2",
-      "notes": "Call alerts: calls during the fall clock change now alert, and a wrong PC clock or a stuck CAD query no longer holds them up.",
+      "version": "1.15.3",
+      "notes": "Updates: the CAD collector or display is always started again after an update, even when the Python package check fails.",
       "published": "2026-12-15",
       "display": {
-        "url": "https://github.com/dscalesponce/station-dispatch-display-releases/releases/download/windows-1.15.2/station-dispatch-display-setup-1.15.2.exe",
-        "size": 4606040,
-        "sha256": "e93696699e0bedc5cfc3912fd7c26cd0a30263a0023a691412728bc6979301f1"
+        "url": "https://github.com/dscalesponce/station-dispatch-display-releases/releases/download/windows-1.15.3/station-dispatch-display-setup-1.15.3.exe",
+        "size": 4606800,
+        "sha256": "f2a7f524d36c668e44da37a5aab59b27f91a6f6a85d4941d503d0b6b56b0aec1"
       },
       "alert": {
-        "url": "https://github.com/dscalesponce/station-dispatch-display-releases/releases/download/windows-1.15.2/station-dispatch-call-alert-setup-1.15.2.exe",
-        "size": 4605897,
-        "sha256": "932ec099f2dee80220168baa332be25af115d89114222e8bf99f76491618b863"
+        "url": "https://github.com/dscalesponce/station-dispatch-display-releases/releases/download/windows-1.15.3/station-dispatch-call-alert-setup-1.15.3.exe",
+        "size": 4606705,
+        "sha256": "c3bbd60e911b7cf67327944cc05550f0b33172b5575780fe45ed73e5a257b4c7"
       }
     },
     "stable": {
