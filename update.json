@@ -16,18 +16,18 @@
   },
   "windows": {
     "test": {
-      "version": "1.15.0",
-      "notes": "New name StationCast with a new icon and setup art. Settings are kept.",
-      "published": "2026-12-14",
+      "version": "1.15.1",
+      "notes": "Shortcuts now show the new StationCast icon after an update.",
+      "published": "2026-12-15",
       "display": {
-        "url": "https://github.com/dscalesponce/station-dispatch-display-releases/releases/download/windows-1.15.0/station-dispatch-display-setup-1.15.0.exe",
-        "size": 4607505,
-        "sha256": "19d14111e4fb236bcc501c15c7f9651f89bc354e58a9b717c6b3e0bcf477a32f"
+        "url": "https://github.com/dscalesponce/station-dispatch-display-releases/releases/download/windows-1.15.1/station-dispatch-display-setup-1.15.1.exe",
+        "size": 4607696,
+        "sha256": "019c8b45f6e51c4ab386c345dde659db8283b7e2cfb50989d3d67ba15a8a9a3d"
       },
       "alert": {
-        "url": "https://github.com/dscalesponce/station-dispatch-display-releases/releases/download/windows-1.15.0/station-dispatch-call-alert-setup-1.15.0.exe",
-        "size": 4607397,
-        "sha256": "de1d0de15134d7d4e5a1c080a003ae3e2351493aff5ae6f3cf81fe0735ec1f27"
+        "url": "https://github.com/dscalesponce/station-dispatch-display-releases/releases/download/windows-1.15.1/station-dispatch-call-alert-setup-1.15.1.exe",
+        "size": 4607567,
+        "sha256": "35b1a4f484241832185c343185ff2407253f37fd0b8b4aa8c627c2734357bfee"
       }
     },
     "stable": {
