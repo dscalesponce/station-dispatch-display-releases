@@ -16,18 +16,18 @@
   },
   "windows": {
     "test": {
-      "version": "1.15.1",
-      "notes": "Shortcuts now show the new StationCast icon after an update.",
+      "version": "1.15.2",
+      "notes": "Call alerts: calls during the fall clock change now alert, and a wrong PC clock or a stuck CAD query no longer holds them up.",
       "published": "2026-12-15",
       "display": {
-        "url": "https://github.com/dscalesponce/station-dispatch-display-releases/releases/download/windows-1.15.1/station-dispatch-display-setup-1.15.1.exe",
-        "size": 4607696,
-        "sha256": "019c8b45f6e51c4ab386c345dde659db8283b7e2cfb50989d3d67ba15a8a9a3d"
+        "url": "https://github.com/dscalesponce/station-dispatch-display-releases/releases/download/windows-1.15.2/station-dispatch-display-setup-1.15.2.exe",
+        "size": 4606040,
+        "sha256": "e93696699e0bedc5cfc3912fd7c26cd0a30263a0023a691412728bc6979301f1"
       },
       "alert": {
-        "url": "https://github.com/dscalesponce/station-dispatch-display-releases/releases/download/windows-1.15.1/station-dispatch-call-alert-setup-1.15.1.exe",
-        "size": 4607567,
-        "sha256": "35b1a4f484241832185c343185ff2407253f37fd0b8b4aa8c627c2734357bfee"
+        "url": "https://github.com/dscalesponce/station-dispatch-display-releases/releases/download/windows-1.15.2/station-dispatch-call-alert-setup-1.15.2.exe",
+        "size": 4605897,
+        "sha256": "932ec099f2dee80220168baa332be25af115d89114222e8bf99f76491618b863"
       }
     },
     "stable": {
