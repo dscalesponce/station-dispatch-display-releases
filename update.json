@@ -16,18 +16,18 @@
   },
   "windows": {
     "test": {
-      "version": "1.14.3",
-      "notes": "Collector status page can show friendly device names (device names.ini). Update check retries after a certificate error.",
-      "published": "2026-12-11",
+      "version": "1.15.0",
+      "notes": "New name StationCast with a new icon and setup art. Settings are kept.",
+      "published": "2026-12-14",
       "display": {
-        "url": "https://github.com/dscalesponce/station-dispatch-display-releases/releases/download/windows-1.14.3/station-dispatch-display-setup-1.14.3.exe",
-        "size": 5318566,
-        "sha256": "e6af01d2a86155b8fcd1ea97607fd8a2fa59aed4aa3992ca4f8465d4b3127e70"
+        "url": "https://github.com/dscalesponce/station-dispatch-display-releases/releases/download/windows-1.15.0/station-dispatch-display-setup-1.15.0.exe",
+        "size": 4607505,
+        "sha256": "19d14111e4fb236bcc501c15c7f9651f89bc354e58a9b717c6b3e0bcf477a32f"
       },
       "alert": {
-        "url": "https://github.com/dscalesponce/station-dispatch-display-releases/releases/download/windows-1.14.3/station-dispatch-call-alert-setup-1.14.3.exe",
-        "size": 5318412,
-        "sha256": "4294ea818b47e374527ec1c746751f2849687b3b419fee792b62b9c2150e1d28"
+        "url": "https://github.com/dscalesponce/station-dispatch-display-releases/releases/download/windows-1.15.0/station-dispatch-call-alert-setup-1.15.0.exe",
+        "size": 4607397,
+        "sha256": "de1d0de15134d7d4e5a1c080a003ae3e2351493aff5ae6f3cf81fe0735ec1f27"
       }
     },
     "stable": {
